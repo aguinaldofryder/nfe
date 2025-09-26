@@ -17,7 +17,12 @@
     </licenses>
 
     <modules>
-        <module>allinone</module>
+        <module>legado</module>
+        <module>nfe</module>
+        <module>nfe/nfe-310</module>
+        <module>nfe/nfe-400</module>
+        <module>commons</module>
+        <module>nfe/nfe-shared</module>
     </modules>
 
     <scm>
@@ -48,7 +53,12 @@
 
     <dependencies>
 
-
+        <!-- Logging -->
+        <dependency>
+            <groupId>org.slf4j</groupId>
+            <artifactId>slf4j-api</artifactId>
+            <version>${slf4j.version}</version>
+        </dependency>
         <!-- Unit testing -->
         <dependency>
             <groupId>org.slf4j</groupId>
@@ -65,40 +75,6 @@
     </dependencies>
 
     <build>
-        <resources>
-            <resource>
-                <filtering>false</filtering>
-                <directory>allinone/src/main/resources</directory>
-            </resource>
-            <resource>
-                <filtering>false</filtering>
-                <directory>allinone/src/main/java</directory>
-                <includes>
-                    <include>**</include>
-                </includes>
-                <excludes>
-                    <exclude>**/*.java</exclude>
-                </excludes>
-            </resource>
-        </resources>
-
-        <testResources>
-            <testResource>
-                <filtering>false</filtering>
-                <directory>allinone/src/test/resources</directory>
-            </testResource>
-            <testResource>
-                <filtering>false</filtering>
-                <directory>allinone/src/test/java</directory>
-                <includes>
-                    <include>**</include>
-                </includes>
-                <excludes>
-                    <exclude>**/*.java</exclude>
-                </excludes>
-            </testResource>
-        </testResources>
-
         <plugins>
             <!-- Configuracao do build-->
             <plugin>
