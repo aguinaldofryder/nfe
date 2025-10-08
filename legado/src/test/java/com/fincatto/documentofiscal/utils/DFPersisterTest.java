@@ -3,7 +3,6 @@ package com.fincatto.documentofiscal.utils;
 import java.io.File;
 import java.io.FileNotFoundException;
 import java.net.URI;
-import java.util.Objects;
 
 import org.apache.commons.lang3.StringUtils;
 import org.junit.Assert;
@@ -83,7 +82,7 @@ public class DFPersisterTest {
     
     @Test
     public void deveParsearCorretamenteArquivoDaNota310() throws Exception {
-        final File file = new File(new URI(Objects.requireNonNull(DFPersisterTest.class.getClassLoader().getResource("nota.xml")).getFile()).getPath());
+        final File file = new File(new URI(DFPersisterTest.class.getResource("nota.xml").getFile()).getPath());
         final com.fincatto.documentofiscal.nfe310.classes.nota.NFNota object = this.persister.read(com.fincatto.documentofiscal.nfe310.classes.nota.NFNota.class, file);
         Assert.assertNotNull(object);
     }
@@ -97,8 +96,7 @@ public class DFPersisterTest {
     
     @Test
     public void deveParsearCorretamenteArquivoDaNotaProcessada310() throws Exception {
-        final File file = new File(Objects.requireNonNull(DFPersisterTest.class.getClassLoader()
-            .getResource("notaprocessada.xml")).getFile());
+        final File file = new File(new URI(DFPersisterTest.class.getResource("notaprocessada.xml").getFile()).getPath());
         final com.fincatto.documentofiscal.nfe310.classes.nota.NFNotaProcessada object = this.persister.read(com.fincatto.documentofiscal.nfe310.classes.nota.NFNotaProcessada.class, file);
         Assert.assertNotNull(object);
     }
@@ -112,7 +110,7 @@ public class DFPersisterTest {
     
     @Test
     public void deveParsearCorretamenteArquivoDoNFEnviaEventoCartaCorrecao() throws Exception {
-        final File file = new File(new URI(Objects.requireNonNull(DFPersisterTest.class.getClassLoader().getResource("enviaEventoCartaCorrecao.xml")).getFile()).getPath());
+        final File file = new File(new URI(DFPersisterTest.class.getResource("enviaEventoCartaCorrecao.xml").getFile()).getPath());
         final NFEnviaEventoCartaCorrecao object = this.persister.read(NFEnviaEventoCartaCorrecao.class, file);
         Assert.assertNotNull(object);
     }
@@ -126,7 +124,7 @@ public class DFPersisterTest {
     
     @Test
     public void deveParsearCorretamenteArquivoDoNFEnviaEventoCancelamento() throws Exception {
-        final File file = new File(new URI(Objects.requireNonNull(DFPersisterTest.class.getClassLoader().getResource("enviaEventoCancelamento.xml")).getFile()).getPath());
+        final File file = new File(new URI(DFPersisterTest.class.getResource("enviaEventoCancelamento.xml").getFile()).getPath());
         final NFEnviaEventoCancelamento object = this.persister.read(NFEnviaEventoCancelamento.class, file);
         Assert.assertNotNull(object);
     }
@@ -140,7 +138,7 @@ public class DFPersisterTest {
     
     @Test
     public void deveParsearCorretamenteArquivoDoNFEnviaEventoInutilizacao() throws Exception {
-        final File file = new File(new URI(Objects.requireNonNull(DFPersisterTest.class.getClassLoader().getResource("enviaEventoInutilizacao.xml")).getFile()).getPath());
+        final File file = new File(new URI(DFPersisterTest.class.getResource("enviaEventoInutilizacao.xml").getFile()).getPath());
         final NFEnviaEventoInutilizacao object = this.persister.read(NFEnviaEventoInutilizacao.class, file);
         Assert.assertNotNull(object);
     }
@@ -148,7 +146,8 @@ public class DFPersisterTest {
 	/**
 	 * Metodo auxiliar para simular e mesclar na String a cricao de uma nova
 	 * propriedade/tag no XML, evitando criacao de objetos para representar novas tags
-	 * @param xmlNFNota XML da nota a ser modificado
+	 * 
+	 * @param xmlNFNota
 	 * @return xmlNFNota + propriedadeAdicionalNT + xmlNFNota
 	 */
     private String mesclaSimulaPropriedadeNovaAdicionadaNormaTecnicaNova(String xmlNFNota ) {

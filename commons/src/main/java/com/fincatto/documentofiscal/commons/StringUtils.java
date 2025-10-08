@@ -247,4 +247,15 @@ public class StringUtils {
     public static int length(final String value) {
         return value == null ? 0 : value.length();
     }
+
+    /**
+     * Converte a string informada para letras maiúsculas.
+     * Se a string for nula, retorna null.
+     *
+     * @param value String a ser convertida
+     * @return String em maiúsculas ou null se a entrada for nula
+     */
+    public static String upperCase(final String value) {
+        return value == null ? null : value.toUpperCase();
+    }
 }
