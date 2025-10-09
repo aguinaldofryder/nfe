@@ -23,6 +23,8 @@
         <module>nfe/nfe-400</module>
         <module>commons</module>
         <module>nfe/nfe-shared</module>
+        <module>mdfe</module>
+        <module>cte</module>
     </modules>
 
     <scm>

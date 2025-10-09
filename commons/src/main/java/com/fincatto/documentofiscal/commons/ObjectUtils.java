@@ -32,7 +32,7 @@ public class ObjectUtils {
      * @param defaultValue Valor padrão a ser retornado caso value seja nulo
      * @return value se não for nulo, caso contrário defaultValue
      */
-    public static BigDecimal defaultIfNull(final BigDecimal value, final BigDecimal defaultValue) {
+    public static <T> T defaultIfNull(final T value, final T defaultValue) {
         return value != null ? value : defaultValue;
     }
 }

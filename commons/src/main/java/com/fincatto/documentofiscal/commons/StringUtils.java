@@ -258,4 +258,35 @@ public class StringUtils {
     public static String upperCase(final String value) {
         return value == null ? null : value.toUpperCase();
     }
+
+    /**
+     * Remove espaços do início e fim da string. Se a string for nula, retorna string vazia.
+     *
+     * @param value String a ser tratada
+     * @return String sem espaços nas extremidades ou string vazia se a entrada for nula
+     */
+    public static String stripToEmpty(final String value) {
+        return value == null ? "" : value.trim();
+    }
+
+    /**
+     * Verifica se a string informada é igual a qualquer uma das strings no array fornecido.
+     * Retorna false se a string base ou o array for nulo.
+     * A comparação é case-sensitive e considera valores nulos.
+     *
+     * @param str String a ser comparada
+     * @param searchStrings Array de strings para comparação
+     * @return true se str for igual a qualquer string do array, false caso contrário
+     */
+    public static boolean equalsAny(final String str, final String... searchStrings) {
+        if (searchStrings == null) {
+            return false;
+        }
+        for (String searchString : searchStrings) {
+            if (equals(str, searchString)) {
+                return true;
+            }
+        }
+        return false;
+    }
 }
