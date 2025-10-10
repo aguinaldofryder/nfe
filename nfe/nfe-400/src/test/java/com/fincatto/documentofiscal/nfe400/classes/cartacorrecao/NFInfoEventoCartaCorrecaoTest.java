@@ -1,9 +1,9 @@
 package com.fincatto.documentofiscal.nfe400.classes.cartacorrecao;
 
 import com.fincatto.documentofiscal.commons.DFAmbiente;
-import com.fincatto.documentofiscal.DFConfig;
+import com.fincatto.documentofiscal.nfe400.DFConfig;
 import com.fincatto.documentofiscal.commons.DFUnidadeFederativa;
-import com.fincatto.documentofiscal.FabricaDeObjetosFake;
+import com.fincatto.documentofiscal.nfe400.FabricaDeObjetosFake;
 import com.fincatto.documentofiscal.nfe400.classes.evento.NFInfoEvento;
 import org.junit.Assert;
 import org.junit.Test;

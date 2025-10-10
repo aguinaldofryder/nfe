@@ -1,8 +1,8 @@
 package com.fincatto.documentofiscal.nfe400.classes.nota;
 
-import com.fincatto.documentofiscal.DFBase;
-import com.fincatto.documentofiscal.classes.NFEndereco;
-import com.fincatto.documentofiscal.converters.NFStringNullToEmptyConverter;
+import com.fincatto.documentofiscal.nfe400.DFBase;
+import com.fincatto.documentofiscal.nfe400.classes.NFEndereco;
+import com.fincatto.documentofiscal.nfe400.converters.NFStringNullToEmptyConverter;
 import com.fincatto.documentofiscal.commons.validators.DFStringValidador;
 import org.apache.commons.lang3.StringUtils;
 import org.simpleframework.xml.Element;

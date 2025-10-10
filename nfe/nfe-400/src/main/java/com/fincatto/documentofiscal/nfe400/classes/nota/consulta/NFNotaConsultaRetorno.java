@@ -1,9 +1,9 @@
 package com.fincatto.documentofiscal.nfe400.classes.nota.consulta;
 
 import com.fincatto.documentofiscal.commons.DFAmbiente;
-import com.fincatto.documentofiscal.DFBase;
+import com.fincatto.documentofiscal.nfe400.DFBase;
 import com.fincatto.documentofiscal.commons.DFUnidadeFederativa;
-import com.fincatto.documentofiscal.classes.NFProtocolo;
+import com.fincatto.documentofiscal.nfe400.classes.NFProtocolo;
 import com.fincatto.documentofiscal.nfe400.classes.evento.cancelamento.NFRetornoCancelamento;
 import org.simpleframework.xml.*;
 

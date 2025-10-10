@@ -1,6 +1,6 @@
 package com.fincatto.documentofiscal.nfe400.classes.evento.epec;
 
-import com.fincatto.documentofiscal.DFBase;
+import com.fincatto.documentofiscal.nfe400.DFBase;
 import com.fincatto.documentofiscal.nfe400.classes.nota.NFNota;
 import com.fincatto.documentofiscal.nfe400.classes.nota.assinatura.NFSignature;
 import com.fincatto.documentofiscal.commons.validators.DFBigDecimalValidador;

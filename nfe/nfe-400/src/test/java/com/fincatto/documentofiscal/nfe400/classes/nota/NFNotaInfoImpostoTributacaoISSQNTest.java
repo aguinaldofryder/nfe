@@ -1,6 +1,6 @@
 package com.fincatto.documentofiscal.nfe400.classes.nota;
 
-import com.fincatto.documentofiscal.classes.NFNotaInfoImpostoTributacaoISSQN;
+import com.fincatto.documentofiscal.nfe400.classes.NFNotaInfoImpostoTributacaoISSQN;
 import org.junit.Assert;
 import org.junit.Test;
 

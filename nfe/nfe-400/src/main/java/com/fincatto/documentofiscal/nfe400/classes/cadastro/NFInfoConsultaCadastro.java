@@ -1,6 +1,6 @@
 package com.fincatto.documentofiscal.nfe400.classes.cadastro;
 
-import com.fincatto.documentofiscal.DFBase;
+import com.fincatto.documentofiscal.nfe400.DFBase;
 import com.fincatto.documentofiscal.commons.validators.DFStringValidador;
 import org.simpleframework.xml.Element;
 

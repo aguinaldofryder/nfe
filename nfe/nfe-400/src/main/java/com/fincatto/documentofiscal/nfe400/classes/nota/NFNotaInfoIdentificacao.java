@@ -1,6 +1,6 @@
 package com.fincatto.documentofiscal.nfe400.classes.nota;
 
-import com.fincatto.documentofiscal.DFBase;
+import com.fincatto.documentofiscal.nfe400.DFBase;
 import com.fincatto.documentofiscal.classes.*;
 import com.fincatto.documentofiscal.commons.DFAmbiente;
 import com.fincatto.documentofiscal.commons.DFModelo;
@@ -10,6 +10,8 @@ import com.fincatto.documentofiscal.commons.validators.DFIntegerValidador;
 import com.fincatto.documentofiscal.commons.validators.DFListValidador;
 import com.fincatto.documentofiscal.commons.validators.DFStringValidador;
 import com.fincatto.documentofiscal.nfe.shared.NFTipoEmissao;
+import com.fincatto.documentofiscal.nfe400.classes.*;
+import com.fincatto.nfe400.classes.*;
 import org.simpleframework.xml.Element;
 import org.simpleframework.xml.ElementList;
 

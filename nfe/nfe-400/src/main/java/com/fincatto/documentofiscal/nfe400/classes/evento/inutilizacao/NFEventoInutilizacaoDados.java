@@ -1,7 +1,7 @@
 package com.fincatto.documentofiscal.nfe400.classes.evento.inutilizacao;
 
 import com.fincatto.documentofiscal.commons.DFAmbiente;
-import com.fincatto.documentofiscal.DFBase;
+import com.fincatto.documentofiscal.nfe400.DFBase;
 import com.fincatto.documentofiscal.commons.DFUnidadeFederativa;
 import com.fincatto.documentofiscal.commons.validators.DFIntegerValidador;
 import com.fincatto.documentofiscal.commons.validators.DFStringValidador;

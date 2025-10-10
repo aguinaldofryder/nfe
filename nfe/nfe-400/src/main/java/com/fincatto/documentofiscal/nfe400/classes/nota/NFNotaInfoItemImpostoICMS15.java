@@ -1,9 +1,9 @@
 package com.fincatto.documentofiscal.nfe400.classes.nota;
 
-import com.fincatto.documentofiscal.DFBase;
-import com.fincatto.documentofiscal.classes.NFNotaInfoImpostoTributacaoICMS;
-import com.fincatto.documentofiscal.classes.NFNotaMotivoReducaoADREM;
-import com.fincatto.documentofiscal.classes.NFOrigem;
+import com.fincatto.documentofiscal.nfe400.DFBase;
+import com.fincatto.documentofiscal.nfe400.classes.NFNotaInfoImpostoTributacaoICMS;
+import com.fincatto.documentofiscal.nfe400.classes.NFNotaMotivoReducaoADREM;
+import com.fincatto.documentofiscal.nfe400.classes.NFOrigem;
 import com.fincatto.documentofiscal.commons.validators.DFBigDecimalValidador;
 import org.simpleframework.xml.Element;
 

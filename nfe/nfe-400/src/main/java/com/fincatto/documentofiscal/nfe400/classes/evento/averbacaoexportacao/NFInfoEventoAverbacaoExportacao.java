@@ -1,7 +1,7 @@
 package com.fincatto.documentofiscal.nfe400.classes.evento.averbacaoexportacao;
 
 import com.fincatto.documentofiscal.commons.DFAmbiente;
-import com.fincatto.documentofiscal.DFBase;
+import com.fincatto.documentofiscal.nfe400.DFBase;
 import com.fincatto.documentofiscal.commons.DFUnidadeFederativa;
 import com.fincatto.documentofiscal.commons.validators.DFBigDecimalValidador;
 import com.fincatto.documentofiscal.commons.validators.DFIntegerValidador;

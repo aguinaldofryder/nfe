@@ -1,7 +1,7 @@
 package com.fincatto.documentofiscal.nfe400.classes.nota;
 
-import com.fincatto.documentofiscal.DFBase;
-import com.fincatto.documentofiscal.classes.NFTipo;
+import com.fincatto.documentofiscal.nfe400.DFBase;
+import com.fincatto.documentofiscal.nfe400.classes.NFTipo;
 import com.fincatto.documentofiscal.commons.validators.DFBigDecimalValidador;
 import com.fincatto.documentofiscal.commons.validators.DFListValidador;
 import com.fincatto.documentofiscal.commons.validators.DFStringValidador;

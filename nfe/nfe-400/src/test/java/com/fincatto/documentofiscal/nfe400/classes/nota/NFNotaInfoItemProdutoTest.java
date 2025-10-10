@@ -1,8 +1,9 @@
 package com.fincatto.documentofiscal.nfe400.classes.nota;
 
-import com.fincatto.documentofiscal.FabricaDeObjetosFake;
-import com.fincatto.documentofiscal.classes.NFProdutoCompoeValorNota;
-import com.fincatto.documentofiscal.utils.DFPersister;
+import com.fincatto.documentofiscal.nfe400.FabricaDeObjetosFake;
+import com.fincatto.documentofiscal.nfe400.classes.NFProdutoCompoeValorNota;
+import com.fincatto.documentofiscal.classes.nota.*;
+import com.fincatto.documentofiscal.nfe400.utils.DFPersister;
 import org.junit.Assert;
 import org.junit.Test;
 

@@ -1,6 +1,6 @@
 package com.fincatto.documentofiscal.nfe400.classes.nota;
 
-import com.fincatto.documentofiscal.classes.NFNotaInfoAgropecuarioTipoGuia;
+import com.fincatto.documentofiscal.nfe400.classes.NFNotaInfoAgropecuarioTipoGuia;
 import com.fincatto.documentofiscal.commons.DFUnidadeFederativa;
 import org.junit.Test;
 

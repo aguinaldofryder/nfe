@@ -1,10 +1,10 @@
 package com.fincatto.documentofiscal.nfe400.classes.nota;
 
-import com.fincatto.documentofiscal.DFBase;
-import com.fincatto.documentofiscal.classes.NFNotaInfoItemModalidadeBCICMS;
-import com.fincatto.documentofiscal.classes.NFNotaInfoItemModalidadeBCICMSST;
-import com.fincatto.documentofiscal.classes.NFNotaSituacaoOperacionalSimplesNacional;
-import com.fincatto.documentofiscal.classes.NFOrigem;
+import com.fincatto.documentofiscal.nfe400.DFBase;
+import com.fincatto.documentofiscal.nfe400.classes.NFNotaInfoItemModalidadeBCICMS;
+import com.fincatto.documentofiscal.nfe400.classes.NFNotaInfoItemModalidadeBCICMSST;
+import com.fincatto.documentofiscal.nfe400.classes.NFNotaSituacaoOperacionalSimplesNacional;
+import com.fincatto.documentofiscal.nfe400.classes.NFOrigem;
 import com.fincatto.documentofiscal.commons.validators.DFBigDecimalValidador;
 import org.simpleframework.xml.Element;
 

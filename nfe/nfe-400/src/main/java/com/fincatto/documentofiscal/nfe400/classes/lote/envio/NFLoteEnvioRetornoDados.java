@@ -1,6 +1,6 @@
 package com.fincatto.documentofiscal.nfe400.classes.lote.envio;
 
-import com.fincatto.documentofiscal.DFBase;
+import com.fincatto.documentofiscal.nfe400.DFBase;
 
 public class NFLoteEnvioRetornoDados extends DFBase {
 

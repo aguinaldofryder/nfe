@@ -19,8 +19,8 @@ import com.fincatto.documentofiscal.mdfe.classes.distribuicao.MDFeDistribuicaoCo
 import com.fincatto.documentofiscal.mdfe.classes.distribuicao.MDFeDistribuicaoInt;
 import com.fincatto.documentofiscal.mdfe.classes.distribuicao.MDFeDistribuicaoIntRetorno;
 import com.fincatto.documentofiscal.mdfe.classes.distribuicao.MDFeDistribuicaoNSU;
-import com.fincatto.documentofiscal.MDFeConfig;
-import com.fincatto.documentofiscal.classes.MDFAutorizador3;
+import com.fincatto.documentofiscal.mdfe3.MDFeConfig;
+import com.fincatto.documentofiscal.mdfe3.classes.MDFAutorizador3;
 import com.fincatto.documentofiscal.validadores.DFXMLValidador;
 
 public class WSDistribuicaoMDFe {

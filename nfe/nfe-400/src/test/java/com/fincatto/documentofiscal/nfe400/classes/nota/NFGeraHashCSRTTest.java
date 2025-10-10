@@ -1,8 +1,8 @@
 package com.fincatto.documentofiscal.nfe400.classes.nota;
 
 import com.fincatto.documentofiscal.commons.DFUnidadeFederativa;
-import com.fincatto.documentofiscal.NFeConfig;
-import com.fincatto.documentofiscal.utils.NFGeraHashCSRT;
+import com.fincatto.documentofiscal.nfe400.NFeConfig;
+import com.fincatto.documentofiscal.nfe400.utils.NFGeraHashCSRT;
 import org.junit.Assert;
 import org.junit.Test;
 

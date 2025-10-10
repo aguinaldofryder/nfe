@@ -1,8 +1,8 @@
 package com.fincatto.documentofiscal.nfe400.classes.nota;
 
-import com.fincatto.documentofiscal.DFBase;
-import com.fincatto.documentofiscal.classes.NFProdutoCompoeValorNota;
-import com.fincatto.documentofiscal.converters.NFStringNullToEmptyConverter;
+import com.fincatto.documentofiscal.nfe400.DFBase;
+import com.fincatto.documentofiscal.nfe400.classes.NFProdutoCompoeValorNota;
+import com.fincatto.documentofiscal.nfe400.converters.NFStringNullToEmptyConverter;
 import com.fincatto.documentofiscal.commons.validators.DFBigDecimalValidador;
 import com.fincatto.documentofiscal.commons.validators.DFIntegerValidador;
 import com.fincatto.documentofiscal.commons.validators.DFListValidador;

@@ -1,6 +1,6 @@
 package com.fincatto.documentofiscal.nfe400.classes.consulta;
 
-import com.fincatto.documentofiscal.FabricaDeObjetosFake;
+import com.fincatto.documentofiscal.nfe400.FabricaDeObjetosFake;
 import com.fincatto.documentofiscal.commons.DFAmbiente;
 import com.fincatto.documentofiscal.commons.DFUnidadeFederativa;
 import org.junit.Assert;

@@ -1,7 +1,7 @@
 package com.fincatto.documentofiscal.nfe400.classes.nota;
 
-import com.fincatto.documentofiscal.FabricaDeObjetosFake;
-import com.fincatto.documentofiscal.classes.NFNotaInfoItemProdutoArmamentoTipo;
+import com.fincatto.documentofiscal.nfe400.FabricaDeObjetosFake;
+import com.fincatto.documentofiscal.nfe400.classes.NFNotaInfoItemProdutoArmamentoTipo;
 import org.junit.Assert;
 import org.junit.Test;
 

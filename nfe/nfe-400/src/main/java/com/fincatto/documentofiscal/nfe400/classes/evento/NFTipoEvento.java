@@ -1,6 +1,6 @@
 package com.fincatto.documentofiscal.nfe400.classes.evento;
 
-import com.fincatto.documentofiscal.DFBase;
+import com.fincatto.documentofiscal.nfe400.DFBase;
 import com.fincatto.documentofiscal.commons.validators.DFBigDecimalValidador;
 import com.fincatto.documentofiscal.commons.validators.DFStringValidador;
 import org.simpleframework.xml.Attribute;

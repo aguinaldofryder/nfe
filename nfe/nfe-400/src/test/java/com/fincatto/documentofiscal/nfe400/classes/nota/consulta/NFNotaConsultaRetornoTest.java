@@ -2,8 +2,8 @@ package com.fincatto.documentofiscal.nfe400.classes.nota.consulta;
 
 import com.fincatto.documentofiscal.commons.DFAmbiente;
 import com.fincatto.documentofiscal.commons.DFUnidadeFederativa;
-import com.fincatto.documentofiscal.FabricaDeObjetosFake;
-import com.fincatto.documentofiscal.classes.NFProtocolo;
+import com.fincatto.documentofiscal.nfe400.FabricaDeObjetosFake;
+import com.fincatto.documentofiscal.nfe400.classes.NFProtocolo;
 import com.fincatto.documentofiscal.nfe400.classes.evento.cancelamento.NFRetornoCancelamento;
 import org.junit.Assert;
 import org.junit.Test;

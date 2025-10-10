@@ -1,8 +1,8 @@
 package com.fincatto.documentofiscal.nfe400.classes.nota;
 
 import com.fincatto.documentofiscal.commons.DFUnidadeFederativa;
-import com.fincatto.documentofiscal.FabricaDeObjetosFake;
-import com.fincatto.documentofiscal.classes.NFIndicadorFormaPagamento;
+import com.fincatto.documentofiscal.nfe400.FabricaDeObjetosFake;
+import com.fincatto.documentofiscal.nfe400.classes.NFIndicadorFormaPagamento;
 import org.junit.Assert;
 import org.junit.Test;
 

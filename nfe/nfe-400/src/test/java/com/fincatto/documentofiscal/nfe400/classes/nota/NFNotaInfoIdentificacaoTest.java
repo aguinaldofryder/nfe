@@ -1,15 +1,16 @@
 package com.fincatto.documentofiscal.nfe400.classes.nota;
 
+import com.fincatto.documentofiscal.classes.nota.*;
 import com.fincatto.documentofiscal.commons.DFAmbiente;
-import com.fincatto.documentofiscal.DFConfig;
+import com.fincatto.documentofiscal.nfe400.DFConfig;
 import com.fincatto.documentofiscal.commons.DFModelo;
 import com.fincatto.documentofiscal.commons.DFUnidadeFederativa;
 import com.fincatto.documentofiscal.nfe.shared.NFTipoEmissao;
-import com.fincatto.documentofiscal.FabricaDeObjetosFake;
-import com.fincatto.documentofiscal.classes.NFFinalidade;
-import com.fincatto.documentofiscal.classes.NFProcessoEmissor;
-import com.fincatto.documentofiscal.classes.NFTipo;
-import com.fincatto.documentofiscal.classes.NFTipoImpressao;
+import com.fincatto.documentofiscal.nfe400.FabricaDeObjetosFake;
+import com.fincatto.documentofiscal.nfe400.classes.NFFinalidade;
+import com.fincatto.documentofiscal.nfe400.classes.NFProcessoEmissor;
+import com.fincatto.documentofiscal.nfe400.classes.NFTipo;
+import com.fincatto.documentofiscal.nfe400.classes.NFTipoImpressao;
 import org.junit.Assert;
 import org.junit.Test;
 

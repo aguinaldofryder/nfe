@@ -1,5 +1,6 @@
 package com.fincatto.documentofiscal.nfe400.classes.cadastro;
 
+import com.fincatto.documentofiscal.classes.cadastro.*;
 import com.fincatto.documentofiscal.commons.DFUnidadeFederativa;
 import org.junit.Assert;
 import org.junit.Test;

@@ -1,7 +1,7 @@
 package com.fincatto.documentofiscal.nfe400.classes.nota;
 
-import com.fincatto.documentofiscal.classes.NFNotaInfoImpostoTributacaoICMS;
-import com.fincatto.documentofiscal.classes.NFOrigem;
+import com.fincatto.documentofiscal.nfe400.classes.NFNotaInfoImpostoTributacaoICMS;
+import com.fincatto.documentofiscal.nfe400.classes.NFOrigem;
 import org.junit.Assert;
 import org.junit.Test;
 

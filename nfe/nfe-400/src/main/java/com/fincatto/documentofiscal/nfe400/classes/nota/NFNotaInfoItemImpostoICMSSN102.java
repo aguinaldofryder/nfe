@@ -1,8 +1,8 @@
 package com.fincatto.documentofiscal.nfe400.classes.nota;
 
-import com.fincatto.documentofiscal.DFBase;
-import com.fincatto.documentofiscal.classes.NFNotaSituacaoOperacionalSimplesNacional;
-import com.fincatto.documentofiscal.classes.NFOrigem;
+import com.fincatto.documentofiscal.nfe400.DFBase;
+import com.fincatto.documentofiscal.nfe400.classes.NFNotaSituacaoOperacionalSimplesNacional;
+import com.fincatto.documentofiscal.nfe400.classes.NFOrigem;
 import org.simpleframework.xml.Element;
 
 public class NFNotaInfoItemImpostoICMSSN102 extends DFBase {

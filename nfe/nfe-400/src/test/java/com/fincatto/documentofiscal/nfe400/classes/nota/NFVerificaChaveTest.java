@@ -1,6 +1,6 @@
 package com.fincatto.documentofiscal.nfe400.classes.nota;
 
-import com.fincatto.documentofiscal.utils.NFVerificaChave;
+import com.fincatto.documentofiscal.nfe400.utils.NFVerificaChave;
 import org.junit.Assert;
 import org.junit.Test;
 

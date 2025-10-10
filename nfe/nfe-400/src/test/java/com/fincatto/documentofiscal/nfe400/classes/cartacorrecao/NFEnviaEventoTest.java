@@ -1,6 +1,6 @@
 package com.fincatto.documentofiscal.nfe400.classes.cartacorrecao;
 
-import com.fincatto.documentofiscal.FabricaDeObjetosFake;
+import com.fincatto.documentofiscal.nfe400.FabricaDeObjetosFake;
 import com.fincatto.documentofiscal.nfe400.classes.evento.cartacorrecao.NFEnviaEventoCartaCorrecao;
 import org.junit.Assert;
 import org.junit.Test;

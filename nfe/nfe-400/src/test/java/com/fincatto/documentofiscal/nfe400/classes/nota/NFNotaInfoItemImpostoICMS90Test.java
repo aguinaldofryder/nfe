@@ -1,6 +1,8 @@
 package com.fincatto.documentofiscal.nfe400.classes.nota;
 
 import com.fincatto.documentofiscal.classes.*;
+import com.fincatto.documentofiscal.nfe400.classes.*;
+import com.fincatto.nfe400.classes.*;
 import org.junit.Assert;
 import org.junit.Test;
 
